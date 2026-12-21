@@ -60,6 +60,20 @@ Every official installer in GitHub Releases is built from this repository on Git
 
 ---
 
+## Install
+
+[View all releases](..releases)
+
+| Platform | Download | Run |
+|----------|----------|-----|
+| **Windows x64** | [KuKu-Remote-windows-x64.7z](..releases) | Run installer → launch KuKu Remote |
+| **Linux x64** | [KuKu-Remote-Linux-x64.run](..releases) | `chmod +x` → run installer |
+| **macOS Apple Silicon** | [`KuKu-Remote-<ver>-arm64.dmg`](..releases) | Open DMG → drag to Applications |
+
+- The full client needs Windows 10/11 or macOS 12.3+; Lite supports Windows 7 SP1+ and macOS 11+.
+- The Windows full client includes pre-login service and UAC secure-desktop support.
+- On macOS, the full client's pinned signature keeps Screen Recording & Accessibility grants.
+
 ## Feature tour
 
 ### Home & device management
@@ -224,28 +238,6 @@ Relays are shared with **encrypted share codes** (`kuku-relay://enc1/…`) and c
 - **Mandatory end-to-end encryption** on every route: `X25519` key exchange, `HKDF-SHA256`, `ChaCha20-Poly1305`, with `Ed25519` host identity pinning. Relays only see ciphertext; a changed host key requires explicit re-trust.
 - **Fail-closed hosting**: a host refuses to listen without an account binding or a strong credential; unencrypted sessions get no input, files, clipboard or terminal.
 - **Transparent builds**: installers are built from this repository with signed provenance; pinned signing identities keep OS permissions across updates.
-
----
-
-## Install
-
-[View all releases](..releases)
-
-| Platform | Download | Run |
-|----------|----------|-----|
-| **Windows x64** | [KuKu-Remote-windows-x64.7z](..releases) | Run installer → launch KuKu Remote |
-| **Linux x64** | [KuKu-Remote-Linux-x64.run](..releases) | `chmod +x` → run installer |
-| **macOS Apple Silicon** | [`KuKu-Remote-<ver>-arm64.dmg`](..releases) | Open DMG → drag to Applications |
-
-- The full client needs Windows 10/11 or macOS 12.3+; Lite supports Windows 7 SP1+ and macOS 11+.
-- The Windows full client includes pre-login service and UAC secure-desktop support.
-- On macOS, the full client's pinned signature keeps Screen Recording & Accessibility grants.
-
-Verify that a file was built from this repository:
-
-```bash
-gh attestation verify <downloaded-file> --repo kukuvm/kuku-remote
-```
 
 ---
 
