@@ -11,6 +11,19 @@ Every official installer in GitHub Releases is built from this repository on Git
 > All screenshots and animations in this README are rendered from fictional demo data (no real accounts, devices or IP addresses).
 
 ---
+## Install
+
+[View all releases](..releases)
+
+| Platform | Download | Run |
+|----------|----------|-----|
+| **Windows x64** | [KuKu-Remote-windows-x64.7z](..releases) | Run installer → launch KuKu Remote |
+| **Linux x64** | [KuKu-Remote-Linux-x64.run](..releases) | `chmod +x` → run installer |
+| **macOS Apple Silicon** | [`KuKu-Remote-<ver>-arm64.dmg`](..releases) | Open DMG → drag to Applications |
+
+- The full client needs Windows 10/11 or macOS 12.3+; Lite supports Windows 7 SP1+ and macOS 11+.
+- The Windows full client includes pre-login service and UAC secure-desktop support.
+- On macOS, the full client's pinned signature keeps Screen Recording & Accessibility grants.
 
 ## Contents
 
@@ -59,20 +72,6 @@ Every official installer in GitHub Releases is built from this repository on Git
 </table>
 
 ---
-
-## Install
-
-[View all releases](..releases)
-
-| Platform | Download | Run |
-|----------|----------|-----|
-| **Windows x64** | [KuKu-Remote-windows-x64.7z](..releases) | Run installer → launch KuKu Remote |
-| **Linux x64** | [KuKu-Remote-Linux-x64.run](..releases) | `chmod +x` → run installer |
-| **macOS Apple Silicon** | [`KuKu-Remote-<ver>-arm64.dmg`](..releases) | Open DMG → drag to Applications |
-
-- The full client needs Windows 10/11 or macOS 12.3+; Lite supports Windows 7 SP1+ and macOS 11+.
-- The Windows full client includes pre-login service and UAC secure-desktop support.
-- On macOS, the full client's pinned signature keeps Screen Recording & Accessibility grants.
 
 ## Feature tour
 
